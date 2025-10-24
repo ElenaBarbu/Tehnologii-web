@@ -1,0 +1,82 @@
+body {
+background-color:#353e49;
+}
+.login-container {
+display: flex;
+width: 60%;
+max-width: 1000px;
+height: 500px;
+min-height: 300px;
+}
+.login-image{
+flex: 1;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+.login-image img {
+width: 70%;
+height: 70%;
+object-fit: cover;
+}
+.separator {
+width: 5px;
+background-color: #fff;
+}
+.login-form {
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin-left: 40px;
+padding: 40px;
+color: #fff;
+}
+.login-form h2 {
+margin-bottom: 30px;
+text-align: center;
+font-weight: normal;
+}
+.login-form input {
+padding: 15px;
+margin-bottom: 20px;
+border: 10px;
+border-radius: …;
+font-size: 15px;
+}
+input:focus {
+outline: 1px solid blue;
+}
+input:hover {
+transform: scale(1.02); 
+transition: all .1s ease-in-out;
+}
+.login-form button {
+padding: 15px;
+background-color: rgb(55, 79, 200);
+border: none;
+border-radius: 5px;
+color: white;
+font-size: 15px;
+cursor: pointer;
+transition: background 0.3s;
+}
+.login-form button:hover {
+background-color: #5180bd;
+}
+.register-text {
+margin-top: 14px;
+text-align: center;
+font-size: 14px;
+color: #fff;
+}
+.register-text a {
+color: #3471B8;
+text-decoration: none;
+font-weight: bold;
+transition: color 0.3s;
+}
+.register-text a:hover {
+color: #024A76;
+}
